@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Morraba;
+  src: url(../public/Fonts/ad97f831c842163a-s.p.woff2);
+}
+@font-face {
+  font-family: YekanBakh;
+  src: url(../public/Fonts/a52ed9519e94f900-s.p.woff2);
+}
+@font-face {
+  font-family: YekanBakh-Bold;
+  src: url(../public/Fonts/9c90097f74db5e7f-s.p.woff2);
+}
+@layer utilities {
+  .flex-center {
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@theme {
+  --font-YekanBakh: YekanBakh;
+  --font-Morraba: Morraba;
+}
+@layer base {
+  body {
+    @apply font-YekanBakh;
+  }
+}
