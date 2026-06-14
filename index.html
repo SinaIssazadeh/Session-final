@@ -170,7 +170,7 @@ class= "bg-stone-100 w-full placeholder-gray-400 text-md rounded-lg pr-6 py-2 pl
 <!-- CategorySlider-->
  <div class=" flex items-center gap-1.5 justify-between lg:hidden mt-5 text-green-600 px-6">
     <button class="flex items-center gap-0.5">
-         <p class=" text-sm font-YekanBakh-Bold" > <  مشاهده همه </p>
+         <p class=" text-sm font-YekanBakh-Bold" >  مشاهده همه </p>
     </button>
     <div class=" flex items-center gap-1">
     <h2 class="font-Morraba text-black">دسته بندی محصولات</h2>
@@ -1529,13 +1529,65 @@ class= "bg-stone-100 w-full placeholder-gray-400 text-md rounded-lg pr-6 py-2 pl
                </div>
             </div>
           </div>
-
+          <div class="swiper-button-prev absolute transform -translate-y-70 left-3 z-10 cursor-pointer items-center jusfify-center rounded-full border border-[rgb(221,221,221)] bg-[rgb(255,255,255)] lg:flex size-8">
+            <div class="[&_svg]:h-full [&_svg]:w-full !h-4 !w-4 transform rotate-180"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 8" style="transform: translateX(-1px);"><g clip-path="url(#pdp-angle_svg__a)"><path stroke="#888" stroke-linecap="round" stroke-linejoin="round" d="M5.004 1.996 3 4l2.004 2.004"></path></g><defs><clipPath id="pdp-angle_svg__a"><path fill="#fff" d="M0 0h8v8H0z"></path></clipPath></defs></svg></div>
+          </div>
+          <div class="swiper-button-next absolute transform -translate-y-70 top-3 left-3 z-10 cursor-pointer items-center jusfify-center rounded-full border border-[rgb(221,221,221)] bg-[rgb(255,255,255)] lg:flex size-8">
+            <div class="[&_svg]:h-full [&_svg]:w-full !h-4 !w-4 transform"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 8" style="transform: translateX(-1px);"><g clip-path="url(#pdp-angle_svg__a)"><path stroke="#888" stroke-linecap="round" stroke-linejoin="round" d="M5.004 1.996 3 4l2.004 2.004"></path></g><defs><clipPath id="pdp-angle_svg__a"><path fill="#fff" d="M0 0h8v8H0z"></path></clipPath></defs></svg></div>
+          </div>
         </div>
-        
       </div>
     </div>
   </div>
  </div>
+   <!-- Brands -->
+    <div>
+      <div class="flex flex-col gap-6 max-lg:hidden lg:px-6">
+        <div class="flex flex-wrap justify-between items-center">
+          <div class="flex items-center gap-1">
+            <img class="size-6 lg:size-8" src="/public/Logo/badgetick.webp" alt="">
+            <h2 class="lg:text-2xl font-Morraba">برندهای محبوب</h2>
+          </div>
+          <div>
+            <button class="h-10 flex items-center gap-0.5 lg:text-base text-green-600">
+              <p class="text-lg text-green-600 font-YekanBakh-Bold">مشاهده‌ همه</p>
+              <div class="[&_svg]:h-full [&_svg]:w-full !size-4 rotate-90 lg:!size-7 [&_path]:stroke-green-600">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16"><path stroke="#101010" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m5.334 6.667 2.667 2.666 2.666-2.666"></path></svg></div>
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 lg:gap-3">
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div> 
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+            <div class="aspect-[1.618] overflow-hidden rounded-md lg:aspect-[2.851]">
+              <img class="w-full object-cover" src="/public/Card/1759937989.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 <script>
 var swiper = new Swiper(".mySwiper", {
