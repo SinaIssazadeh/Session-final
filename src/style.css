@@ -10,6 +10,7 @@
 @font-face {
   font-family: YekanBakh-Bold;
   src: url(../public/Fonts/9c90097f74db5e7f-s.p.woff2);
+  font-weight: 600;
 }
 @layer utilities {
   .flex-center {
@@ -21,9 +22,50 @@
 @theme {
   --font-YekanBakh: YekanBakh;
   --font-Morraba: Morraba;
+  --font-YekanBakh-Bold: YekanBakh-Bold;
 }
 @layer base {
   body {
     @apply font-YekanBakh;
   }
+}
+
+.swiper-pagination-bullet {
+  background: #374151 !important;
+  width: 8px !important;
+  height: 8px !important;
+  opacity: 0.6 !important;
+  border-radius: 50% !important;
+  margin: 0 !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.swiper-pagination-bullet-active {
+  background: #ffffff !important;
+  width: 26px !important;
+  border-radius: 9999px !important;
+  opacity: 1 !important;
+}
+.HomeFooterAboutAccordionMobile_homeFooterAboutAccordionDescriptionMobile__N0Dhy {
+  position: relative;
+  font-size: 0.75rem;
+  --tw-text-opacity: 1;
+  color: rgb(109, 110, 113);
+  overflow: hidden;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.2s;
+}
+.HomeFooterAboutAccordionMobile_homeFooterAboutAccordionShadowMobile__qDlZ2::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  --tw-content: "";
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(
+    to top,
+    #f5f5f7 0%,
+    rgba(245, 245, 247, 0) 100%
+  );
 }
